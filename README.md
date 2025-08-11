@@ -2,6 +2,9 @@
 
 A 3D tower defense game built with Rust and the Bevy game engine.
 
+<img width="1675" height="973" alt="image" src="https://github.com/user-attachments/assets/dabebbe8-abe1-4237-9575-d6c6d1860a88" />
+
+
 ## 🎮 How to Play
 
 ### Objective
